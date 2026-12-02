@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nimmi Sunder — Backend Engineer transitioning into Generative AI Engineering. Explore experience, skills and projects.">
+  <title>Nimmi Sunder | Backend & AI Engineer</title>
+  <style>
+    :root {
+      --bg: #0b1020; --panel: #121a2e; --panel2: #17223a; --text: #edf2ff;
+      --muted: #aab6cf; --accent: #7c9cff; --accent2: #69e0c0; --line: rgba(255,255,255,.11);
+      --shadow: 0 18px 50px rgba(0,0,0,.22);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; background: radial-gradient(circle at 80% 0%, #1a2850 0, transparent 32%), var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px); background: rgba(11,16,32,.82); border-bottom: 1px solid var(--line); }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .3px; }
+    .brand span { color: var(--accent2); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--text); }
+    .hero { padding: 92px 0 76px; display: grid; grid-template-columns: 1.5fr .8fr; gap: 48px; align-items: center; }
+    .eyebrow { color: var(--accent2); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .76rem; }
+    h1 { font-size: clamp(2.7rem, 7vw, 5rem); line-height: 1.05; margin: 14px 0 18px; letter-spacing: -2px; }
+    h1 span { color: var(--accent); }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 690px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 10px; font-weight: 700; border: 1px solid var(--line); }
+    .btn.primary { background: var(--accent); color: #081126; border-color: var(--accent); }
+    .btn:hover { transform: translateY(-2px); transition: .2s ease; }
+    .hero-card { background: linear-gradient(145deg, rgba(124,156,255,.18), rgba(105,224,192,.08)); border: 1px solid var(--line); border-radius: 22px; padding: 28px; box-shadow: var(--shadow); }
+    .hero-card .initials { width: 78px; height: 78px; border-radius: 22px; display: grid; place-items: center; background: var(--accent); color: #081126; font-size: 1.8rem; font-weight: 900; margin-bottom: 22px; }
+    .stat { padding: 14px 0; border-top: 1px solid var(--line); }
+    .stat strong { display: block; font-size: 1.45rem; }
+    .stat small { color: var(--muted); }
+    section { padding: 56px 0; }
+    .section-head { margin-bottom: 26px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0 0 5px; letter-spacing: -.8px; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card { background: rgba(18,26,46,.88); border: 1px solid var(--line); border-radius: 16px; padding: 22px; box-shadow: var(--shadow); }
+    .card h3 { margin: 0 0 5px; font-size: 1.12rem; }
+    .meta { color: var(--accent2); font-size: .88rem; font-weight: 650; margin-bottom: 12px; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; margin: 10px 0 0; }
+    li { margin: 6px 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { background: var(--panel2); color: #dce6ff; border: 1px solid var(--line); padding: 7px 11px; border-radius: 999px; font-size: .88rem; }
+    .timeline { display: grid; gap: 16px; }
+    .role-top { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .date { color: var(--muted); font-size: .88rem; }
+    .project { display: flex; flex-direction: column; }
+    .project .chips { margin-top: auto; padding-top: 16px; }
+    .contact { text-align: center; background: linear-gradient(135deg, rgba(124,156,255,.13), rgba(105,224,192,.08)); border: 1px solid var(--line); border-radius: 22px; padding: 38px 24px; }
+    .contact p { margin: 8px 0 22px; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); text-align: center; padding: 25px 0; font-size: .88rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 65px; gap: 28px; }
+      .hero-card { max-width: 440px; }
+      .grid { grid-template-columns: 1fr; }
+      .navlinks { gap: 12px; font-size: .82rem; }
+      nav { align-items: flex-start; padding: 15px 0; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Nimmi<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Backend Engineer · Generative AI</div>
+      <h1>Hi, I'm <span>Nimmi Sunder.</span></h1>
+      <p class="lead">Backend Engineer with 8+ years of experience building scalable applications, REST APIs and integrations. Currently transitioning into Generative AI Engineering, building practical LLM-powered and RAG applications.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my projects</a>
+        <a class="btn" href="mailto:nimmisunder93@gmail.com">Contact me</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <div class="initials">NS</div>
+      <h2 style="margin:0 0 5px">Nimmi Sunder</h2>
+      <p style="margin:0 0 18px">Kollam, Kerala, India</p>
+      <div class="stat"><strong>8+ years</strong><small>Software development experience</small></div>
+      <div class="stat"><strong>AI / RAG</strong><small>Hands-on project development</small></div>
+      <div class="stat"><strong>Python · FastAPI</strong><small>Current focus</small></div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><h2>About me</h2><p>Combining backend engineering experience with applied AI development.</p></div>
+      <div class="card">
+        <p>I'm a software engineer experienced in designing, developing and maintaining backend applications, database-driven systems, REST APIs and third-party integrations. My background includes PHP, Laravel and CodeIgniter, along with work on e-commerce platforms, payment workflows and cloud-based file handling.</p>
+        <p>I'm now focused on Generative AI Engineering. I have been building Python-based applications involving document processing, text chunking, embeddings, vector search, hybrid retrieval, reranking and LLM integration.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><h2>Technical skills</h2><p>Technologies and tools used across my work and projects.</p></div>
+      <div class="card">
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span>
+          <span class="chip">Generative AI</span><span class="chip">RAG</span><span class="chip">LLM Integration</span>
+          <span class="chip">Embeddings</span><span class="chip">FAISS</span><span class="chip">BM25</span>
+          <span class="chip">Sentence Transformers</span><span class="chip">Ollama</span><span class="chip">PHP</span>
+          <span class="chip">Laravel</span><span class="chip">CodeIgniter</span><span class="chip">REST APIs</span>
+          <span class="chip">MySQL</span><span class="chip">SQLite</span><span class="chip">AWS S3</span>
+          <span class="chip">OpenCV</span><span class="chip">Tesseract OCR</span><span class="chip">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head"><h2>Professional experience</h2><p>Software development and backend engineering journey.</p></div>
+      <div class="timeline">
+        <article class="card">
+          <div class="role-top"><div><h3>Backend & AI Application Development</h3><div class="meta">Independent projects · Remote</div></div><div class="date">June 2026 – Present</div></div>
+          <ul><li>Building Python-based applications and exploring practical Generative AI solutions.</li><li>Developing RAG applications involving document processing, embeddings, semantic search and LLM integration.</li><li>Applying backend engineering experience to API development, database management and application architecture.</li></ul>
+        </article>
+        <article class="card">
+          <div class="role-top"><div><h3>Senior Developer</h3><div class="meta">AgileEngine · Remote</div></div><div class="date">April 2025 – May 2026</div></div>
+          <ul><li>Worked on scalable backend systems for global e-commerce platforms, APIs, integrations and business logic.</li><li>Resolved issues in payment workflows, transaction validation and third-party integrations.</li><li>Collaborated in Agile environments using GitHub, Jenkins and Confluence.</li></ul>
+          <p><strong>Technologies:</strong> Python, FastAPI, React.js, REST APIs</p>
+        </article>
+        <article class="card">
+          <div class="role-top"><div><h3>Senior Developer</h3><div class="meta">Latent – An Alpha OBS LLP Venture · Remote</div></div><div class="date">August 2022 – February 2025</div></div>
+          <ul><li>Designed scalable backend systems and third-party integrations, including payment, authentication and communication platforms.</li><li>Implemented secure file storage and data handling using AWS S3.</li><li>Improved reliability through debugging, testing and performance optimization.</li></ul>
+          <p><strong>Technologies:</strong> Python, PHP, Laravel, CodeIgniter, REST APIs, AWS S3</p>
+        </article>
+        <article class="card">
+          <div class="role-top"><div><h3>Software Application Support Engineer</h3><div class="meta">National Informatics Centre, Government of India · Thiruvananthapuram</div></div><div class="date">May 2018 – December 2021</div></div>
+          <ul><li>Built a CMS-based project using CodeIgniter.</li><li>Implemented barcode-based pass generation for secure user authentication.</li><li>Optimized SEO and website speed, improving page-load performance from 50% to 94%.</li></ul>
+        </article>
+        <article class="card">
+          <div class="role-top"><div><h3>Software Engineer</h3><div class="meta">Viarch Technologies · Thiruvananthapuram</div></div><div class="date">June 2017 – April 2018</div></div>
+          <p>Contributed to backend development, database interactions, core application features and API development.</p>
+        </article>
+        <article class="card">
+          <div class="role-top"><div><h3>Junior PHP Developer</h3><div class="meta">Soddisfare · Thiruvananthapuram</div></div><div class="date">September 2015 – May 2017</div></div>
+          <p>Assisted in developing and maintaining web applications, building foundational experience in backend development and system design.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><h2>Featured projects</h2><p>Practical applications across Generative AI and backend development.</p></div>
+      <div class="grid">
+        <article class="card project">
+          <h3>Intelligent Document Assistant</h3><div class="meta">Python · FastAPI · Streamlit · RAG</div>
+          <p>An AI-powered document question-answering application. Users can upload PDFs and ask natural-language questions about their content.</p>
+          <ul><li>PDF extraction and page-level processing with PyMuPDF.</li><li>Chunking, Sentence Transformers embeddings and FAISS vector search.</li><li>Hybrid retrieval using BM25 and vector search, with RRF and Cross-Encoder reranking.</li><li>Ollama / Llama 3 answer generation, REST APIs and source references.</li></ul>
+          <div class="chips"><span class="chip">FAISS</span><span class="chip">BM25</span><span class="chip">Ollama</span><span class="chip">Reranking</span></div>
+        </article>
+        <article class="card project">
+          <h3>RAG-Based AI Search System</h3><div class="meta">Python · Embeddings · FAISS</div>
+          <p>A Retrieval-Augmented Generation pipeline for retrieving relevant information from document content.</p>
+          <ul><li>Implemented text chunking, embedding generation and vector indexing.</li><li>Built semantic search using cosine similarity and vector embeddings.</li><li>Implemented top-k similarity-based retrieval and explored local LLM integration.</li></ul>
+          <div class="chips"><span class="chip">Semantic Search</span><span class="chip">Vector Search</span><span class="chip">Top-k Retrieval</span></div>
+        </article>
+        <article class="card project">
+          <h3>PlateWatch AI – Vehicle Entry Management</h3><div class="meta">Python · OpenCV · Tesseract OCR · SQLite</div>
+          <p>An AI-powered vehicle entry application that extracts license-plate text from uploaded images.</p>
+          <ul><li>Implemented OCR-based plate detection with manual verification and correction.</li><li>Stored vehicle registration numbers, entry timestamps, image paths and entry statuses in SQLite.</li><li>Used Streamlit, Ollama, Llama 3.1 and Pandas.</li></ul>
+          <div class="chips"><span class="chip">OpenCV</span><span class="chip">OCR</span><span class="chip">SQLite</span><span class="chip">Streamlit</span></div>
+        </article>
+        <article class="card project">
+          <h3>Selected Backend Projects</h3><div class="meta">PHP · Laravel · Python Django · REST APIs</div>
+          <ul><li><strong>DMS:</strong> Secure file management with role-based access, encryption and optimized file handling.</li><li><strong>Online Course Portal:</strong> Course management, enrollment and content delivery using Django.</li><li><strong>TrustedCarers:</strong> Backend features, social authentication and secure payment integrations.</li><li><strong>Vediclab:</strong> REST APIs and automated workflows using triggers and stored procedures.</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><h2>Education & certification</h2></div>
+      <div class="grid">
+        <div class="card"><h3>B.Tech in Information Technology</h3><div class="meta">College of Engineering, Perumon, Kollam · 2011–2015</div><p>Percentage: 72%</p></div>
+        <div class="card"><h3>Generative AI & Prompt Engineering</h3><div class="meta">Certification</div><p>Certification in Generative AI and Prompt Engineering.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div class="eyebrow">Let's connect</div>
+        <h2 style="font-size:2rem;margin:8px 0">Interested in working together?</h2>
+        <p>I'm open to opportunities in backend engineering, AI applications and junior AI/ML roles where I can contribute my software engineering experience while growing in AI.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn primary" href="mailto:nimmisunder93@gmail.com">nimmisunder93@gmail.com</a>
+          <a class="btn" href="tel:+919526667425">+91 95266 67425</a>
+        </div>
+        <p style="margin:18px 0 0">Kollam, Kerala, India</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Nimmi Sunder. Built with HTML & CSS.</div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
